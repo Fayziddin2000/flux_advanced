@@ -23,14 +23,22 @@
 
 ## Screenshots
 
+**Auth flow → shop → cart**
+
 <p align="center">
-  <img src="docs/screenshots/login.png" width="220" alt="Phone login" />
-  <img src="docs/screenshots/products.png" width="220" alt="Products list" />
-  <img src="docs/screenshots/detail.png" width="220" alt="Product detail" />
-  <img src="docs/screenshots/cart.png" width="220" alt="Cart" />
+  <img src="docs/screenshots/login.png" width="200" alt="Phone login" />
+  <img src="docs/screenshots/otp.png" width="200" alt="OTP verify" />
+  <img src="docs/screenshots/products.png" width="200" alt="Products list" />
+  <img src="docs/screenshots/detail.png" width="200" alt="Product detail" />
 </p>
 
-> Add screenshots to `docs/screenshots/` and they'll show up here.
+**Cart + theme switching**
+
+<p align="center">
+  <img src="docs/screenshots/cart.png" width="200" alt="Cart" />
+  <img src="docs/screenshots/profile-light.png" width="200" alt="Profile (light)" />
+  <img src="docs/screenshots/profile-dark.png" width="200" alt="Profile (dark)" />
+</p>
 
 ## Architecture
 
